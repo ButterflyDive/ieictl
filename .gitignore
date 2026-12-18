@@ -1,0 +1,28 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# 运行产物（releases 例外：冻结版本的证据要进仓库）
+results/*
+!results/releases/
+!results/releases/**
+data/cache/
+data/paper/
+data/csv/
+data/orders/
+_tmp/
+tmp*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# 数据分发包（体积大，走单独下载渠道）
+dist/
